@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chaînes d’énergie : 10 exercices</title>
+<meta name="claude:search" content="Série de 10 exercices de technologie pour le collège : compléter la chaîne d’énergie (alimenter, distribuer, convertir, transmettre) d’objets techniques. Chaque exercice est noté et corrigé. Aussi appelé QCM chaîne d’énergie.">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1d2433;--mut:#5b6478;--bd:#c9d0e0;--pri:#2457c5;--ok:#1b7f45;--okb:#e0f5e9;--ko:#b3261e;--kob:#fde8e6;--gr:#e4e7ef}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171f;--card:#1e2330;--tx:#e8ebf3;--mut:#9aa3b8;--bd:#3a4258;--pri:#7aa2ff;--ok:#6fdc9a;--okb:#16352550;--ko:#ff8a80;--kob:#3d1a18;--gr:#2a3042}}
+:root[data-theme="dark"]{--bg:#14171f;--card:#1e2330;--tx:#e8ebf3;--mut:#9aa3b8;--bd:#3a4258;--pri:#7aa2ff;--ok:#6fdc9a;--okb:#16352550;--ko:#ff8a80;--kob:#3d1a18;--gr:#2a3042}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:20px 16px 8px;max-width:1000px;margin:auto}
+h1{margin:0 0 4px;font-size:1.5rem}
+header p{margin:0;color:var(--mut)}
+main{max-width:1000px;margin:auto;padding:8px 16px 80px}
+.ex{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin:16px 0}
+.ex h2{margin:0 0 6px;font-size:1.1rem;color:var(--pri)}
+.desc{font-style:italic;border:1px solid var(--bd);border-radius:8px;padding:10px 12px;margin:0 0 14px;background:var(--bg)}
+.chain{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;align-items:end}.chain .fn{grid-column:1/-1}.ge::after{content:"\2B06";text-align:center;font-size:1.5rem;color:var(--mut);line-height:1}@media (min-width:800px){.chain{grid-template-columns:1.1fr repeat(4,1fr) 1.1fr}.chain .fn{grid-column:auto;grid-row:2}.chain .gi{grid-column:1;grid-row:2/4;align-self:start}.chain .gi::after{content:"\27A1";text-align:right;font-size:1.4rem;color:var(--mut)}.chain .ge{grid-row:1}.chain .ca,.chain .cd,.chain .cc,.chain .ct{grid-row:3}.chain .fa,.chain .ca,.chain .ge1{grid-column:2}.chain .fd,.chain .cd,.chain .ge2{grid-column:3}.chain .fc,.chain .cc,.chain .ge3{grid-column:4}.chain .ft,.chain .ct{grid-column:5}.chain .gres{grid-column:6;grid-row:1/3;align-self:start}.chain .gen{grid-column:6;grid-row:3}}
+.col{display:flex;flex-direction:column;gap:6px}
+.lab{font-size:.78rem;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.fn{background:var(--gr);border:1px solid var(--bd);border-radius:8px;padding:6px;text-align:center;font-weight:700}
+select{width:100%;padding:8px;border:2px solid var(--pri);border-radius:8px;background:var(--card);color:var(--tx);font:inherit;font-size:.92rem}
+select.ok{border-color:var(--ok);background:var(--okb)}
+select.ko{border-color:var(--ko);background:var(--kob)}
+.btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+button{font:inherit;font-weight:600;padding:9px 16px;border-radius:8px;border:2px solid var(--pri);background:var(--pri);color:#fff;cursor:pointer}
+button.sec{background:transparent;color:var(--pri)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button:not(.sec){color:#101420}}
+.res{margin-top:14px;display:none;border-top:2px dashed var(--bd);padding-top:12px}
+.note{font-size:1.2rem;font-weight:800}
+.corr{margin:8px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px}
+.corr li{background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:6px 10px;font-size:.92rem}
+.corr b{display:block;font-size:.75rem;color:var(--mut);text-transform:uppercase}
+.corr li.f{border-color:var(--ko)}
+.total{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--bd);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;gap:16px;align-items:center;flex-wrap:wrap;z-index:5}
+.fig{margin:0 0 14px;text-align:center}.fig svg{width:100%;max-width:440px;height:auto;display:inline-block;background:var(--bg);border:1px solid var(--bd);border-radius:10px}.fig figcaption{font-size:.8rem;color:var(--mut)}.fig text{font:12px system-ui,sans-serif;fill:var(--tx)}.fig .l{stroke:var(--mut);stroke-width:1;fill:none}.fig .o{fill:var(--gr);stroke:var(--tx);stroke-width:2}.fig .t{fill:none;stroke:var(--tx);stroke-width:2.5;stroke-linecap:round}.fig .r{fill:none;stroke:#e5533d;stroke-width:3}.fig .b{fill:#8ec9ff;stroke:var(--tx);stroke-width:1.5}.fig .y{fill:#ffd54a;stroke:var(--tx);stroke-width:1.5}.fig .g{fill:#9aa3b8;stroke:var(--tx);stroke-width:1.5}
+.rap{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 14px;margin:8px 0}.rap summary{cursor:pointer;font-weight:700}.rap ul{margin:8px 0 4px;padding-left:20px;font-size:.92rem}
+</style>
+</head>
+<body>
+<header>
+<h1>La chaîne d’énergie : 10 exercices</h1>
+<p>Pour chaque objet technique, observe le schéma, lis le texte, puis complète la chaîne d’énergie avec les menus déroulants, puis clique sur « Corriger ». Chaque case juste vaut 1 point (10 points par exercice).</p>
+</header>
+<div style="max-width:1000px;margin:auto;padding:0 16px"><details class="rap" open><summary>Rappel : les 6 énergies à utiliser</summary><ul><li><b>Électrique</b> : produite et utilisée pour obtenir une énergie utile (les piles et batteries sont aussi classées ici).</li><li><b>Potentielle</b> : énergie d’un objet qui peut être transformée (ex. un ressort comprimé).</li><li><b>Lumineuse</b> : émission de lumière.</li><li><b>Cinétique</b> : énergie d’un corps en mouvement.</li><li><b>Thermique</b> : chaleur produite par différents processus.</li><li><b>Hydraulique</b> : énergie cinétique liée au déplacement d’un fluide (eau, huile…).</li></ul></details></div>
+<main id="m"></main>
+<div class="total"><strong id="tot">Total : — / 100</strong><button class="sec" id="all">Tout corriger</button><button class="sec" id="rst">Tout recommencer</button></div>
+<script>
+var EN=["électrique","potentielle","lumineuse","cinétique","thermique","hydraulique"];
+// titre, description, énergie d’entrée, énergie obtenue, [alimenter, distribuer, convertir, transmettre, sortie], distracteurs
+var D=[
+["La lampe torche à LED","Une lampe torche fonctionne avec des piles. Quand on appuie sur l’interrupteur, le courant arrive à une diode électroluminescente qui produit de la lumière. Un réflecteur oriente cette lumière pour former un faisceau.","électrique","lumineuse",["Piles","Interrupteur","LED","Réflecteur","Faisceau lumineux"],["Moteur électrique","Hélice","Résistance chauffante"]],
+["La trottinette électrique","Une batterie rechargeable alimente la trottinette. Quand l’utilisateur tourne la poignée d’accélération, le contrôleur dose le courant envoyé vers un moteur situé dans la roue arrière. La roue entraîne la trottinette sur la route.","électrique","cinétique",["Batterie","Contrôleur (poignée d’accélération)","Moteur électrique","Roue","Déplacement de la trottinette"],["Ampoule","Panneau solaire","Résistance chauffante"]],
+["La perceuse sans fil","Une batterie fournit l’énergie à la perceuse. En appuyant sur la gâchette, l’utilisateur met en route le moteur. Le moteur fait tourner le mandrin qui serre le foret.","électrique","cinétique",["Batterie","Gâchette","Moteur électrique","Mandrin","Rotation du foret"],["LED","Prise secteur","Résistance chauffante"]],
+["La bouilloire électrique","La bouilloire est branchée sur le secteur. Un interrupteur et un thermostat commandent le passage du courant dans une résistance chauffante placée sous la cuve. Le fond métallique de la cuve transmet la chaleur à l’eau.","électrique","thermique",["Prise et cordon","Interrupteur et thermostat","Résistance chauffante","Fond de la cuve","Eau chaude"],["Moteur électrique","Hélice","Pile"]],
+["Le lampadaire solaire (la nuit)","La nuit, la batterie du lampadaire alimente une lampe. Un capteur de luminosité allume automatiquement la LED quand il fait sombre. Un diffuseur répartit la lumière vers la route.","électrique","lumineuse",["Batterie","Capteur de luminosité","LED","Diffuseur","Éclairage de la route"],["Moteur électrique","Résistance chauffante","Prise secteur"]],
+["Le mixeur","Le mixeur se branche sur le secteur. Un variateur de vitesse règle l’énergie envoyée au moteur. Le moteur fait tourner une lame qui coupe les aliments au fond du bol.","électrique","cinétique",["Prise et cordon","Variateur de vitesse","Moteur électrique","Lame","Aliments mixés"],["Résistance chauffante","LED","Batterie"]],
+["L’enceinte Bluetooth","La batterie de l’enceinte fournit le courant. Un bouton de volume règle l’intensité du signal envoyé au haut-parleur. Le haut-parleur fait vibrer une membrane, qui met l’air en mouvement.","électrique","cinétique",["Batterie","Bouton de volume","Haut-parleur (bobine)","Membrane","Son émis"],["Moteur électrique","LED","Résistance chauffante"]],
+["Le portail automatique","Le portail est alimenté par le secteur. Une carte électronique reçoit l’ordre de la télécommande et commande un moteur. Le moteur actionne un bras de vérin qui pousse le portail.","électrique","cinétique",["Prise secteur","Carte électronique","Moteur électrique","Bras de vérin","Ouverture du portail"],["Pile","Ampoule","Haut-parleur"]],
+["Le grille-pain","Le grille-pain est branché sur le secteur. Une minuterie coupe le courant au bout du temps réglé. Le courant traverse des résistances chauffantes qui rougissent et chauffent la tranche de pain par rayonnement.","électrique","thermique",["Prise et cordon","Minuterie","Résistances chauffantes","Rayonnement infrarouge","Pain grillé"],["Moteur électrique","Batterie","LED"]],
+["La sonnette électrique","Un transformateur alimente la sonnette à partir du secteur. Quand on appuie sur le bouton-poussoir, un électroaimant attire un marteau qui frappe un timbre. Le timbre vibre et produit un son.","électrique","cinétique",["Transformateur","Bouton-poussoir","Électroaimant","Marteau","Son de la sonnette"],["Résistance chauffante","LED","Batterie"]]
+];
+function L(t,x,y,tx,ty){var yy=y>ty?ty+4:ty-14;return '<path class="l" d="M'+tx+' '+yy+'L'+x+' '+y+'"/><circle cx="'+x+'" cy="'+y+'" r="2.5" fill="var(--tx)"/><text x="'+tx+'" y="'+ty+'" text-anchor="middle">'+t+'</text>'}
+var SV=[
+['<rect class="o" x="50" y="85" width="200" height="40" rx="8"/><rect class="g" x="65" y="92" width="55" height="26"/><rect class="g" x="130" y="92" width="55" height="26"/><rect class="y" x="200" y="78" width="24" height="8"/><path class="o" d="M250 85L330 55V155L250 125Z"/><circle class="y" cx="262" cy="105" r="7"/><path d="M340 70L395 50M340 105H395M340 140L395 160" stroke="#e0a800" stroke-width="3"/>',[['Piles',95,105,95,175],['Interrupteur',212,78,190,45],['LED',262,105,235,195],['Réflecteur',300,70,300,30],['Faisceau lumineux',380,105,335,205]]],
+['<circle class="o" cx="90" cy="170" r="26"/><circle class="o" cx="310" cy="170" r="26"/><circle class="g" cx="90" cy="170" r="10"/><rect class="o" x="90" y="152" width="220" height="12"/><path class="t" d="M310 170L285 45M262 45H312"/><rect class="y" x="300" y="38" width="22" height="10"/><rect class="g" x="190" y="138" width="70" height="14"/><rect class="y" x="135" y="140" width="34" height="12"/>',[['Batterie',225,140,245,105],['Contrôleur',152,140,140,105],['Moteur électrique',90,170,90,225],['Poignée d’accélération',311,43,170,35],['Roue',336,170,370,120]]],
+['<rect class="o" x="110" y="60" width="140" height="45" rx="8"/><rect class="g" x="122" y="70" width="60" height="25"/><rect class="o" x="150" y="105" width="40" height="70" rx="6"/><rect class="g" x="135" y="175" width="75" height="26" rx="4"/><rect class="y" x="190" y="110" width="12" height="24"/><rect class="o" x="250" y="70" width="40" height="24"/><path class="t" d="M290 82H365"/>',[['Moteur électrique',152,82,140,30],['Mandrin',270,70,290,30],['Gâchette',200,125,270,150],['Batterie',172,190,90,222],['Foret',345,82,345,125]]],
+['<path class="b" d="M112 110H288L294 170H106Z"/><path class="t" d="M120 60H280L295 170H105Z"/><rect class="o" x="130" y="48" width="140" height="12"/><path class="t" d="M290 72Q350 90 296 160"/><rect class="o" x="95" y="170" width="210" height="18"/><path class="r" d="M115 180l15-8 15 12 15-12 15 12 15-12 15 12 15-12 15 12 15-12 15 12"/><rect class="y" x="285" y="173" width="14" height="12"/><rect class="y" x="300" y="80" width="14" height="10"/><path class="t" d="M95 180Q55 180 45 205"/><rect class="g" x="35" y="203" width="20" height="12"/>',[['Interrupteur',314,85,358,40],['Thermostat',292,185,350,222],['Résistance chauffante',190,180,200,228],['Fond de la cuve',100,184,55,140],['Prise et cordon',45,208,60,228],['Eau',200,130,200,95]]],
+['<path class="t" d="M20 215H380"/><path style="fill:#ffd54a;opacity:.25" d="M245 62H305L345 212H205Z"/><rect class="o" x="195" y="70" width="10" height="145"/><path class="t" d="M200 70Q200 35 250 35H300"/><rect class="o" x="240" y="35" width="70" height="12"/><circle class="y" cx="255" cy="52" r="4"/><circle class="y" cx="275" cy="52" r="4"/><circle class="y" cx="295" cy="52" r="4"/><rect class="b" x="240" y="58" width="70" height="4"/><path class="b" d="M105 45L175 35L185 65L115 75Z"/><rect class="y" x="205" y="85" width="10" height="8"/><rect class="g" x="175" y="140" width="50" height="35"/>',[['Panneau solaire',140,55,85,22],['LED',255,52,250,15],['Diffuseur',300,60,345,28],['Capteur de luminosité',215,89,335,110],['Batterie',175,157,100,170],['Éclairage de la route',275,190,320,230]]],
+['<path class="b" d="M150 150L160 40H240L250 150Z"/><rect class="o" x="155" y="30" width="90" height="10"/><path class="t" d="M175 138H225"/><rect class="g" x="196" y="140" width="8" height="10"/><rect class="o" x="130" y="150" width="140" height="50" rx="8"/><rect class="g" x="165" y="158" width="70" height="30"/><circle class="y" cx="250" cy="175" r="8"/><path class="t" d="M130 180Q90 180 80 210"/><rect class="g" x="68" y="208" width="20" height="12"/>',[['Lame',185,138,80,95],['Aliments mixés',200,100,330,70],['Moteur électrique',200,175,335,135],['Variateur de vitesse',252,180,330,222],['Prise et cordon',78,212,50,170]]],
+['<rect class="o" x="110" y="25" width="170" height="185" rx="16"/><rect class="g" x="130" y="40" width="70" height="24"/><circle class="y" cx="240" cy="52" r="8"/><circle class="b" cx="195" cy="140" r="50"/><circle class="g" cx="195" cy="140" r="16"/><path class="t" d="M295 110Q312 140 295 170M315 95Q345 140 315 185"/>',[['Batterie',165,52,55,30],['Bouton de volume',240,52,335,30],['Membrane',160,175,50,190],['Haut-parleur (bobine)',195,140,170,230],['Son émis',320,140,355,215]]],
+['<path class="t" d="M10 200H390"/><rect class="o" x="40" y="50" width="34" height="150"/><rect class="g" x="46" y="62" width="22" height="26" style="fill:#4caf50"/><rect class="y" x="46" y="130" width="22" height="30"/><path class="t" d="M74 145L130 125H215"/><rect class="o" x="200" y="80" width="170" height="115" style="fill:none"/><path class="t" d="M240 80V195M280 80V195M320 80V195" style="stroke-width:1.5"/><path class="t" d="M230 55H330M315 45L330 55L315 65"/><rect class="g" x="14" y="180" width="18" height="14"/>',[['Carte électronique',57,75,150,35],['Moteur électrique',57,145,120,178],['Bras de vérin',140,125,140,95],['Prise secteur',23,187,55,225],['Ouverture du portail',330,55,315,28]]],
+['<rect class="o" x="100" y="85" width="200" height="100" rx="14"/><rect class="g" x="130" y="78" width="60" height="9"/><rect class="g" x="210" y="78" width="60" height="9"/><rect class="y" x="140" y="50" width="40" height="40" rx="6" style="fill:#e6b86a"/><path class="r" d="M125 105V170M195 105V170" style="stroke-dasharray:6 4"/><circle class="y" cx="265" cy="150" r="13"/><path class="t" d="M100 170Q60 170 55 205"/><rect class="g" x="45" y="203" width="20" height="12"/>',[['Pain grillé',160,60,160,28],['Résistances chauffantes',125,140,70,45],['Minuterie',265,150,345,130],['Rayonnement infrarouge',160,125,235,218],['Prise et cordon',55,208,40,160]]],
+['<rect class="o" x="40" y="60" width="270" height="130" rx="8" style="fill:none"/><rect class="g" x="55" y="75" width="70" height="45"/><path class="t" d="M65 97l8-10 8 20 8-20 8 20 8-20 8 20 8-10" style="stroke-width:2"/><rect class="g" x="140" y="135" width="55" height="35"/><path class="r" d="M150 135V170M165 135V170M180 135V170" style="stroke-width:2"/><path class="t" d="M195 150L245 125"/><circle class="o" cx="250" cy="122" r="7"/><path class="y" d="M255 175Q255 105 285 105Q315 105 315 175Z" style="fill:#d7b24a"/><path class="t" d="M310 122H345" style="stroke-width:1.5"/><rect class="o" x="345" y="95" width="40" height="55" rx="6"/><circle class="y" cx="365" cy="122" r="10"/>',[['Transformateur',90,75,90,35],['Électroaimant',167,170,150,215],['Marteau',248,118,225,45],['Timbre',300,150,340,215],['Bouton-poussoir',365,122,345,60]]]
+];
+D[4]=["Le pistolet à fléchettes (jouet)","Pour armer le jouet, l’enfant comprime un ressort. Quand il appuie sur la gâchette, le ressort se détend et pousse un piston. Le piston envoie l’air dans le canon, qui propulse la fléchette.","potentielle","cinétique",["Ressort comprimé","Gâchette","Piston","Canon","Fléchette projetée"],["Pile","Moteur électrique","Ampoule"],["potentielle","potentielle"]];
+SV[4]=['<rect class="o" x="80" y="75" width="120" height="50" rx="6"/><path class="t" d="M90 100l8-14 8 28 8-28 8 28 8-28 8 28 8-14"/><rect class="g" x="150" y="80" width="12" height="40"/><rect class="o" x="200" y="88" width="140" height="24"/><rect class="o" x="110" y="125" width="40" height="60" rx="6"/><rect class="y" x="158" y="128" width="10" height="26"/><rect class="y" x="300" y="96" width="55" height="8" style="fill:#e5533d"/><path class="y" d="M355 94L378 100L355 106Z" style="fill:#e5533d"/>',[['Ressort comprimé',110,100,90,40],['Piston',156,82,185,40],['Gâchette',163,150,230,185],['Canon',260,90,275,40],['Fléchette projetée',340,100,335,150]]];
+D[8]=["Le moulin à eau","L’eau d’un canal arrive vers le moulin. Une vanne permet d’ouvrir ou de fermer le passage de l’eau. L’eau en mouvement fait tourner une roue à aubes. Un axe transmet la rotation à la meule, qui écrase le grain.","hydraulique","cinétique",["Canal d’eau","Vanne","Roue à aubes","Axe","Grain écrasé"],["Panneau solaire","Moteur électrique","Ampoule"],["hydraulique","hydraulique"]];
+SV[8]=['<rect class="b" x="15" y="90" width="125" height="14"/><rect class="y" x="128" y="55" width="8" height="50"/><path class="b" d="M140 100H190Q200 115 200 130L140 112Z"/><circle class="t" cx="235" cy="145" r="45"/><path class="t" d="M235 100V190M190 145H280M203 113L267 177M267 113L203 177"/><rect class="o" x="228" y="92" width="14" height="10"/><rect class="o" x="228" y="188" width="14" height="10"/><rect class="o" x="182" y="138" width="10" height="14"/><rect class="o" x="278" y="138" width="10" height="14"/><circle class="g" cx="235" cy="145" r="10"/><path class="t" d="M245 145H315"/><rect class="o" x="315" y="150" width="65" height="18"/><rect class="o" x="320" y="127" width="55" height="18"/><circle class="y" cx="335" cy="122" r="3"/><circle class="y" cx="350" cy="120" r="3"/><circle class="y" cx="365" cy="122" r="3"/>',[['Canal d’eau',50,97,60,45],['Vanne',132,70,165,35],['Roue à aubes',203,177,120,215],['Axe',290,145,285,100],['Meule',347,135,335,60],['Grain écrasé',350,121,350,205]]];
+function fig(i){var s=SV[i];return '<figure class="fig"><svg viewBox="0 0 400 235" role="img" aria-label="Schéma de l’objet">'+s[0]+s[1].map(function(a){return L.apply(null,a)}).join('')+'</svg><figcaption>Schéma simplifié : observe le nom des éléments.</figcaption></figure>'}
+var LAB=["Énergie d’entrée","Alimenter","Distribuer","Convertir","Transmettre","Résultat obtenu"];
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function opts(l,sel){return '<option value="">— choisir —</option>'+l.map(function(x){return '<option>'+x+'</option>'}).join('')}
+var m=document.getElementById('m'),done=[],pts=[];
+function build(){
+ m.innerHTML='';done=[];pts=[];
+ D.forEach(function(d,i){
+  var bank=sh(d[4].concat(d[5])), c=d[4];
+  var s=function(k,l){return '<select data-k="'+k+'">'+opts(l)+'</select>'};
+  var h='<section class="ex" id="e'+i+'"><h2>Exercice '+(i+1)+' – '+d[0]+'</h2><p class="desc">'+d[1]+'</p>'
+  +fig(i)+'<p style="margin:0 0 10px">Complète la chaîne d’énergie :</p><div class="chain">'
+  +'<div class="col gi"><span class="lab">Énergie d’entrée</span>'+s('in',EN)+'</div>'
+  +'<div class="fn fa">Alimenter</div><div class="col ca">'+s('a',bank)+'</div><div class="col ge ge1"><span class="lab">Énergie obtenue</span>'+s('e1',EN)+'</div>'
+  +'<div class="fn fd">Distribuer</div><div class="col cd">'+s('d',bank)+'</div><div class="col ge ge2"><span class="lab">Énergie obtenue</span>'+s('e2',EN)+'</div>'
+  +'<div class="fn fc">Convertir</div><div class="col cc">'+s('c',bank)+'</div><div class="col ge ge3"><span class="lab">Énergie obtenue</span>'+s('e3',EN)+'</div>'
+  +'<div class="fn ft">Transmettre</div><div class="col ct">'+s('t',bank)+'</div><div class="col gen"><span class="lab">Énergie obtenue</span>'+s('e4',EN)+'</div>'
+  +'<div class="col gres"><span class="lab">Résultat obtenu</span>'+s('o',bank)+'</div></div>'
+  +'<div class="btns"><button data-c="'+i+'">Corriger</button><button class="sec" data-r="'+i+'">Recommencer</button></div>'
+  +'<div class="res"></div></section>';
+  m.insertAdjacentHTML('beforeend',h);
+ });
+ tot();
+}
+function ans(d,i){return {in:d[2],a:d[4][0],e1:d[6]?d[6][0]:'électrique',d:d[4][1],e2:d[6]?d[6][1]:'électrique',c:d[4][2],e3:d[3],t:d[4][3],e4:d[3],o:d[4][4]}}
+function check(i){
+ var d=D[i],A=ans(d,i),e=document.getElementById('e'+i),n=0,fails=[];
+ var names={in:'Énergie d’entrée',a:'Alimenter',e1:'Énergie après Alimenter',d:'Distribuer',e2:'Énergie après Distribuer',c:'Convertir',e3:'Énergie après Convertir',t:'Transmettre',e4:'Énergie après Transmettre',o:'Résultat obtenu'};
+ e.querySelectorAll('select').forEach(function(s){
+  var k=s.dataset.k,ok=s.value===A[k];
+  s.classList.remove('ok','ko');s.classList.add(ok?'ok':'ko');s.disabled=true;if(ok)n++;else fails.push(k);
+ });
+ pts[i]=n;done[i]=1;
+ var r=e.querySelector('.res');
+ var msg=n===10?'Excellent, la chaîne est parfaite !':n>=7?'Bien, mais relis le corrigé.':n>=4?'À revoir : relis le texte avec attention.':'Reprends le cours sur la chaîne d’énergie et réessaie.';
+ r.innerHTML='<div class="note">Note : '+n+' / 10 <span style="font-weight:400;font-size:.95rem;color:var(--mut)">(soit '+(n*2)+' / 20)</span></div><div>'+msg+'</div>'
+ +'<strong style="display:block;margin-top:10px">Corrigé</strong><ul class="corr">'
+ +['in','a','e1','d','e2','c','e3','t','e4','o'].map(function(k){return '<li'+(fails.indexOf(k)>=0?' class="f"':'')+'><b>'+names[k]+'</b>'+A[k]+'</li>'}).join('')+'</ul>';
+ r.style.display='block';
+ tot();
+}
+function reset(i){
+ var e=document.getElementById('e'+i);
+ e.querySelectorAll('select').forEach(function(s){s.value='';s.disabled=false;s.classList.remove('ok','ko')});
+ e.querySelector('.res').style.display='none';done[i]=0;pts[i]=0;tot();
+}
+function tot(){
+ var n=0,s=0;for(var i=0;i<D.length;i++){if(done[i]){n++;s+=pts[i]}}
+ document.getElementById('tot').textContent='Total : '+(n?s:'—')+' / 100'+(n&&n<D.length?'  ('+n+' exercice'+(n>1?'s':'')+' corrigé'+(n>1?'s':'')+')':'');
+}
+m.addEventListener('click',function(ev){
+ var t=ev.target;
+ if(t.dataset.c!==undefined)check(+t.dataset.c);
+ if(t.dataset.r!==undefined)reset(+t.dataset.r);
+});
+document.getElementById('all').onclick=function(){for(var i=0;i<D.length;i++)if(!done[i])check(i)};
+document.getElementById('rst').onclick=build;
+build();
+</script>
+</body>
+</html>
